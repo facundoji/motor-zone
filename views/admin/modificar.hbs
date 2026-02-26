@@ -1,0 +1,24 @@
+<div class="container" style="margin-top: 50px;">
+    <h4>Modificar Auto</h4>
+    <form action="/admin/modificar" method="post">
+        <input type="hidden" name="id" value="{{auto.id}}">
+        
+        <div class="mb-3">
+            <label>Marca</label>
+            <input type="text" name="marca" class="form-control" value="{{auto.marca}}">
+        </div>
+
+        <div class="mb-3">
+            <label>Modelo</label>
+            <input type="text" name="modelo" class="form-control" value="{{auto.modelo}}">
+        </div>
+
+        <div class="mb-3">
+            <label>Precio</label>
+            <input type="number" name="precio" class="form-control" value="{{auto.precio}}">
+        </div>
+
+        <button type="submit" class="btn btn-primary">Modificar</button>
+        <a href="/admin" class="btn btn-link">Cancelar</a>
+    </form>
+</div>

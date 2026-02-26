@@ -1,0 +1,24 @@
+<div class="container" style="margin-top: 100px;">
+    <div class="row">
+        <div class="col-6 offset-3">
+            <h4>Agregar un nuevo auto</h4>
+            <form action="/admin/agregar" method="post">
+<div class="mb-3">
+    <input type="text" name="marca" class="form-control" placeholder="Marca (Ej: Fiat)">
+</div>
+<div class="mb-3">
+    <input type="text" name="modelo" class="form-control" placeholder="Modelo (Ej: Palio)">
+</div>
+<div class="mb-3">
+    <input type="number" name="precio" class="form-control" placeholder="Precio">
+</div>
+                <button type="submit" class="btn btn-primary">Guardar</button>
+                <a href="/admin" class="btn btn-secondary">Cancelar</a>
+            </form>
+            
+            {{#if error}}
+                <p class="text-danger mt-3">{{message}}</p>
+            {{/if}}
+        </div>
+    </div>
+</div>

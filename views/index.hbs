@@ -1,0 +1,20 @@
+<div class="container seccion-pagina">
+    <h1 class="titulo-principal">Catálogo Motor Zone</h1>
+    
+    <div class="contenedor-autos">
+        {{#each autos}}
+        <div class="tarjeta-auto">
+            {{!-- 1. MARCA ARRIBA (Con la clase que resalta en el CSS) --}}
+            <span class="marca">{{marca}}</span>
+            
+            {{!-- 2. MODELO ABAJO (El nombre del auto) --}}
+            <h3 class="modelo">{{modelo}}</h3>
+            
+            {{!-- 3. PRECIO --}}
+            <p class="precio">${{precio}}</p>
+            
+            <a href="/contacto" class="boton-consultar">Consultar</a>
+        </div>
+        {{/each}}
+    </div>
+</div>

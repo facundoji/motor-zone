@@ -1,0 +1,39 @@
+<div class="container" style="margin-top: 50px;">
+    
+    {{!-- Título y Botón de Agregar --}}
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Panel de Administración</h2>
+        <a href="/admin/agregar" class="btn btn-success"> + Nuevo Auto</a>
+    </div>
+
+    {{!-- Tabla de Datos --}}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Marca</th>
+                <th>Modelo</th>
+                <th>Precio</th>
+                <th class="text-end">Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each autos}}
+            <tr>
+                <td>{{id}}</td>
+                <td>{{marca}}</td>
+                <td>{{modelo}}</td>
+                <td>${{precio}}</td>
+                <td class="text-end">
+                    <a href="/admin/modificar/{{id}}" class="btn btn-secondary btn-sm">Editar</a>
+                    <a href="/admin/eliminar/{{id}}" class="btn btn-danger btn-sm">Borrar</a>
+                </td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+
+    {{#if error}}
+        <div class="alert alert-danger">{{message}}</div>
+    {{/if}}
+</div>
